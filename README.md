@@ -32,6 +32,7 @@ Think of the medieval guild, rebuilt for software craft:
 - **A living portfolio assistant:** Each maker keeps a private AI assistant that continuously distills their owned work (Git, issue trackers, design docs) into an up-to-date capability profile—without leaking private secrets or proprietary code.
 - **Agent-to-agent matching:** Organizations state the *real* problem, constraints, timing, and budget. Each side's assistant compares fit quietly and accurately before either human wastes time on 100 blind applications.
 - **Collective market transparency (like a union/cooperative):** Guild members share anonymized rate benchmarks and project terms so skilled makers know their true market value and avoid opaque middlemen and underpricing.
+- **"Talk to my assistant":** Forward incoming calls to your assistant. It takes the caller's number and purpose, then calls back on your behalf—so an assistant can be the first point of contact, not just the back office.
 
 ---
 
